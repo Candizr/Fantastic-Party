@@ -1,0 +1,134 @@
+body {
+    font-family: 'Gill Sans';
+    background-color: rgb(216, 199, 209);
+}
+
+header {
+    background-color: rgb(66, 17, 114);
+    padding: 10px;
+    color: rgb(189, 43, 128);
+}
+
+header img {
+    padding-right: 8px;
+}
+
+header a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background-color: rgb(194, 17, 114);
+    padding: 8px;
+    margin-left: 8px;
+    font-size: 14px;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(214, 164, 192);
+    background-color: rgb(105, 73, 136);
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px dashed pink;
+    margin-right: 18px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+main h1{
+    text-align: center;
+    color: rgb(201, 164, 170);
+    border: 1px dashed pink;
+    border-radius: 10px;
+    background-color: rgb(105, 73, 136);
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+h2{
+    color: rgb(206, 180, 194);
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(81, 67, 97);
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border: 1px dashed rgb(199, 162, 168);
+    border-radius: 25px;
+    text-align: center;
+}
+
+.product{
+    color: rgb(59, 8, 126);
+    font-size: 14px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: antiquewhite;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    margin-bottom: 8px;
+    border: 3px dashed purple;
+    border-radius: 25px;
+}
+
+.seasonal{
+    color :rgb(50, 15, 73);
+    background-color: antiquewhite;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.seasonal i{
+    color: rgb(132, 97, 189);
+}
+
+.contact {
+    text-decoration: none;
+    color: rgb(107, 62, 150);
+    background-color: bisque;
+    padding: 5px 10px;
+    border-radius: 15px;
+    border: 1px dotting blueviolet;
+}
+
+.buy{
+    background-color: rgb(250, 241, 231);
+    color: rgb(112, 66, 155);
+    padding: 15px;
+}
+
+.wholesale{
+    background-color: rgb(250, 241, 231);
+    color: rgb(112, 66, 155);
+    padding: 15px;
+    border-bottom: 3px dashed rgb(121, 63, 136);
+}
+
+.about{
+    background-color: rgb(250, 241, 231);
+    color: rgb(112, 66, 155);
+    padding: 15px;
+}
+
+.top {
+    background-color: rgb(255, 245, 233);
+    color: white;
+    padding: 8px 10px;
+    border-radius: 15px;
+    border: 1px solid rgb(90, 62, 109);
+    text-decoration: none;
+    width: 90px;
+}
+
+footer {
+    background-color: rgb(253, 245, 232);
+    padding: 15px;
+}
+
+footer p {
+    background-color: rgb(255, 255, 255);
+    color: rgb(83, 64, 100);
+    padding-top: 10px;
+    padding-bottom: 1opx;
+    padding-left: 8px;
+}
